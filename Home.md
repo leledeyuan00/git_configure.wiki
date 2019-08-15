@@ -6,7 +6,9 @@ Welcome to the git_configure wiki!
 
 `sudo apt-get install rabbitvcs-*`
 
-这个过程可能要等一段时间....
+这个过程可能要等一段时间....先进行下面的操作。
+
+不过如果等太久就更换源吧，换成华为或者清华的。
 
 ***
 
