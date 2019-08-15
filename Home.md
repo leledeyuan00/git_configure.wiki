@@ -116,7 +116,7 @@ Tutorial2 -- push
 
 ![红色叹号](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_015.png)
 
-然后右键点击空白处，选择`commit`，中文版本为`提交`。这时会弹出一个对话框，在上方的`Add Messege `中要添加你为什么修改了这个工程（很重要！），然后点击OK。
+然后右键点击空白处，选择`commit`，中文版本为`提交`。这时会弹出一个对话框，在上方的`Add Messege`中要添加你为什么修改了这个工程（很重要！），然后点击OK。
 
 ![提交commit](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_016.png)
 
@@ -134,13 +134,13 @@ Tutorial 3 -- 添加、删除文件
 
 添加文件之后，在commit里要把 `show unvisioned files` 勾掉，便可以看到新添加的文件，然后选择该文件，点击提交；
 
-删除文件需要使用右键，`RabbitVCS Git > Delete `删除才可以，不然commit会以为这个文件是丢失了，而不是被用户删除了，无法判断是否需要更改服务器中的工程文件。
+删除文件需要使用右键，`RabbitVCS Git > Delete`删除才可以，不然commit会以为这个文件是丢失了，而不是被用户删除了，无法判断是否需要更改服务器中的工程文件。
 
 ***
 
 这些便是Git的基本操作。
 
-Rabbit还有很多方便的功能，比如右键点击Git中的Show Log 可以在本地很方便的查看代码历史的版本更替，等等...
+Rabbit还有很多方便的功能，比如右键点击Git中的`Show Log`可以在本地很方便的查看代码历史的版本更替，等等...
 
 GitLab中也有很多有意思的功能，添加Wiki，提交Issue等等，详细可以查看 http://219.223.251.59:5050/help 。
 
