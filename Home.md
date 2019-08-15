@@ -20,8 +20,49 @@ username和邮箱可用作登录账号，建议填写可使用的邮箱，以后
 
 注册成功后，可以看到 Project 和 Group 等信息，这时先配置一下GitLab账号信息。
 
-点击右上角小头像，选择Setting，左侧选则SSH Keys
+点击右上角小头像，选择Setting，左侧选则SSH Keys。
 
-可以看到右侧出现一个文本框，这个文本框用于输入本地的SSH秘钥，下面我们来获取一下本地的SSH秘钥
+可以看到右侧出现一个文本框，这个文本框用于输入本地的SSH秘钥，下面我们来获取一下本地的SSH秘钥。
 
 ***
+打开终端，输入。其中“”中的 Your Name 替换为Gitlab中注册的Username，邮箱同理。
+
+`git config --global user.name "Your Name"`
+`git config--global user.email "email@example.com"`
+
+然后访问 `～/.ssh` 目录，查看其中是否已存在文件，如果已存在，可以先备份后删除。
+
+`cd ~/.ssh`
+
+生成秘钥，引号内替换为注册邮箱。
+
+`ssh-keygen -trsa -C "youremail@example.com"`
+
+连续按三个回车。（第一个回车是将秘钥生成在默认目录下，第二个回车和第三个回车是生成空密码）
+
+此时`ls`一下`~/.ssh`目录，可以看到两个文件： `id_rsa` 和 `id_rsa.pub`。这两个是成对出现的，我们打开后缀为.pub的文件，这个是公钥。
+
+`sudo gedit id-rsa.pub`
+
+复制所有，至刚刚的GitLab的文本框中，点击添加，如下图。
+
+![添加秘钥](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_008.png)
+
+这时来SSH一下这个服务器。
+
+`ssh -T git@219.223.251.59`
+
+如果第一次访问，则会出现
+
+```
+The authenticity of host 'git@219.223.251.59' can't be established.
+ECDSA key fingerprint is SHA256:HbW3g8zUjNSksFbqTiUWPWg2Bq1x8xdGUrliXFzSnUw.
+Are you sure you want to continue connecting (yes/no)? 
+```
+输入`yes`，回车。
+
+`Warning: Permanently added 'git@219.223.251.59' (ECDSA) to the list of known hosts.`
+
+出现如上信息，则链接成功。
+
+
