@@ -82,7 +82,7 @@ Are you sure you want to continue connecting (yes/no)?
 
 ***
 
-GitLab Tutorial
+GitLab Tutorial1 -- pull
 
 我创建了一个公用的Group，方便大家进行测试
 
@@ -94,3 +94,18 @@ GitLab Tutorial
 
 ![test工程](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_012.png)
 
+在工程内的右边，和`Github`中一样，有一个`clone`的蓝色小按钮，然后点击上面SSH的链接
+
+![clone](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_013.png)
+
+便可以获取该工程的clone链接。回到刚刚新建的文件夹，删掉刚刚测试下载下来的工程，重新使用git -> clone 下载该测试工程～ 
+
+***
+
+Tutorial2 -- push
+
+可以看到文件夹内只有一个`README.md`文件，右下角有一个绿色的小对号，这个对号表示该文件与目前服务器中是一致的。
+
+接下来双击文件进行修改，任意添加一些信息，然后保存。此时可以看到右下角的绿色小对号变成了红色叹号，这是表示该文件被修改了。
+
+然后右键点击空白处，选择`commit`，中文版本为`提交`。这时会弹出一个对话框，在上方的Add Messege 中要添加你为什么修改了这个工程
