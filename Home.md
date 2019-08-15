@@ -125,6 +125,16 @@ Tutorial2 -- push
 
 这时便可以在GitLab中看到刚刚已修改的部分～～
 
+***
+
+Tutorial 3 -- 添加、删除文件
+
+添加文件之后，在commit里要把 `show unvisioned files` 勾掉，便可以看到新添加的文件；
+
+删除文件需要使用右键，`RabbitVCS Git > Delete `删除才可以，不然commit会以为这个文件是丢失了，而不是被用户删除了，无法判断是否需要更改服务器中的工程文件。
+
+***
+
 这些便是Git的基本操作。
 
 Rabbit还有很多方便的功能，比如右键点击Git中的Show Log 可以在本地很方便的查看代码历史的版本更替。等等。。
