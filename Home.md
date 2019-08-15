@@ -78,5 +78,19 @@ Are you sure you want to continue connecting (yes/no)?
 
 点击Git > Clone 在其中输入 `git@219.223.251.59:public_group/test.git` 可用于测试是否成功。
 
+然后大家可以私聊我或者给我发邮件373556662@qq.com，拉大家进入我们的Group中，以后的所有操作都会在Group内完成，包括创建工程、维护代码和编辑wiki。
 
 ***
+
+GitLab Tutorial
+
+我创建了一个公用的Group，方便大家进行测试
+
+在`GitLab`主界面左上角选择`Groups`，然后选择`Explore Groups`
+
+![公用Groups](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_011.png)
+
+选择其中的`public_group`，点击`test`工程
+
+![test工程](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_012.png)
+
