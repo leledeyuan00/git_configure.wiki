@@ -70,6 +70,7 @@ Are you sure you want to continue connecting (yes/no)?
 这时小兔子应该已经安装完成，要重启一下文件系统，打开终端输入
 
 `nautilus -q`
+
 `nautilus`
 
 然后新建一个测试文件夹，右键点击空白处，如果成功，则可以看到右键菜单栏中多了一些内容，这些就是小兔子。
