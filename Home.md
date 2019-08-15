@@ -30,6 +30,7 @@ username和邮箱可用作登录账号，建议填写可使用的邮箱，以后
 打开终端，输入。其中“”中的 Your Name 替换为Gitlab中注册的Username，邮箱同理。
 
 `git config --global user.name "Your Name"`
+
 `git config--global user.email "email@example.com"`
 
 然后访问 `～/.ssh` 目录，查看其中是否已存在文件，如果已存在，可以先备份后删除。
@@ -131,7 +132,7 @@ Tutorial2 -- push
 
 Tutorial 3 -- 添加、删除文件
 
-添加文件之后，在commit里要把 `show unvisioned files` 勾掉，便可以看到新添加的文件；
+添加文件之后，在commit里要把 `show unvisioned files` 勾掉，便可以看到新添加的文件，然后选择该文件，点击提交；
 
 删除文件需要使用右键，`RabbitVCS Git > Delete `删除才可以，不然commit会以为这个文件是丢失了，而不是被用户删除了，无法判断是否需要更改服务器中的工程文件。
 
