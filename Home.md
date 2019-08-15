@@ -106,12 +106,28 @@ Tutorial2 -- push
 
 可以看到文件夹内只有一个`README.md`文件，右下角有一个绿色的小对号，这个对号表示该文件与目前服务器中是一致的。
 
+![绿色小对号](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_018.png)
+
 接下来双击文件进行修改，任意添加一些信息，然后保存。此时可以看到右下角的绿色小对号变成了红色叹号，这是表示该文件被修改了。
 
-然后右键点击空白处，选择`commit`，中文版本为`提交`。这时会弹出一个对话框，在上方的`Add Messege `中要添加你为什么修改了这个工程，然后点击OK。
+![红色叹号](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_015.png)
+
+然后右键点击空白处，选择`commit`，中文版本为`提交`。这时会弹出一个对话框，在上方的`Add Messege `中要添加你为什么修改了这个工程（很重要！），然后点击OK。
+
+![提交commit](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_016.png)
+
+![提交](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/picture/Selection_017.png)
 
 然后在空白处右键，点击`push`进行代码提交。
 
-成功后，便可以在GitLab中看到刚刚已修改的部分，代表此次操作成功～～
+在文件夹中按F5进行刷新，可以看到右下角的红色叹号又变回了绿色小对号，证明此次上传操作成功！
+
+这时便可以在GitLab中看到刚刚已修改的部分～～
 
 这些便是Git的基本操作。
+
+Rabbit还有很多方便的功能，比如右键点击Git中的Show Log 可以在本地很方便的查看代码历史的版本更替。等等。。
+
+GitLab中也有很多有意思的功能，添加Wiki，提交Issue等等，详细可以查看 http://219.223.251.59:5050/help 。
+
+有问题，可以联系373556662@qq.com，撒花～
