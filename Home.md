@@ -31,7 +31,7 @@ username和邮箱可用作登录账号，建议填写可使用的邮箱，以后
 
 `git config --global user.name "Your Name"`
 
-`git config--global user.email "email@example.com"`
+`git config --global user.email "email@example.com"`
 
 然后访问 `～/.ssh` 目录，查看其中是否已存在文件，如果已存在，可以先备份后删除。
 
