@@ -18,7 +18,7 @@ Welcome to the git_configure wiki!
 
 ![注册账号](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_007.png)
 
-username和邮箱可用作登录账号，建议填写可使用的邮箱，以后可能会有右键推送的功能。
+username和邮箱可用作登录账号，建议填写可使用的邮箱，以后可能会有邮件推送的功能。
 
 注册成功后，可以看到 Project 和 Group 等信息，这时先配置一下GitLab账号信息。
 
