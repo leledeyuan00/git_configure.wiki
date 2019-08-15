@@ -44,7 +44,7 @@ username和邮箱可用作登录账号，建议填写可使用的邮箱，以后
 
 `sudo gedit id-rsa.pub`
 
-复制所有，至刚刚的GitLab的文本框中，点击添加，如下图。
+复制所有，至刚刚的GitLab的文本框中，点击添加，`title`会自动生成，如下图。
 
 ![添加秘钥](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_008.png)
 
