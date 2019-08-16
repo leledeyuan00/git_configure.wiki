@@ -2,6 +2,10 @@ Welcome to the git_configure wiki!
 
 ***
 
+[这是Windows版本的Git配置](https://github.com/leledeyuan00/git_configure/wiki/Windows)
+
+***
+
 安装小兔子，小兔子是一个Linux的可视化Git应用程序，可以比较直观的使用Git
 
 `sudo apt-get install rabbitvcs-*`
