@@ -68,3 +68,21 @@ https://gitforwindows.org/
 
 ![](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180331.png)
 
+点击clone之后，首次连接应该会出现
+
+```
+The authenticity of host 'git@219.223.251.59' can't be established.
+ECDSA key fingerprint is SHA256:HbW3g8zUjNSksFbqTiUWPWg2Bq1x8xdGUrliXFzSnUw.
+Are you sure you want to continue connecting (yes/no)? 
+```
+这样的信息，输入yes，回车等待即可。成功会看到文件夹内出现了一个新的test文件夹，打开会发现一个`README.md`的文件，证明Git成功~
+
+***
+
+**安装小乌龟**
+
+
+
+
+
+
