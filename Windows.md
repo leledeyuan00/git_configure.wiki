@@ -1,0 +1,70 @@
+Windows下的Git配置
+
+***
+
+**首先在GitLab中注册账号，与Linux中的一样，我就直接复制来了~**
+
+访问服务器，打开浏览器，点击[GitLab](http://219.223.251.59:5050)或者在地址栏中输入 http://219.223.251.59:5050 
+
+点击Register注册账号，该账号是本地账号，只能在局域网中使用
+
+![注册账号](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_007.png)
+
+username和邮箱可用作登录账号，建议填写可使用的邮箱，以后可能会有邮件推送的功能。
+
+注册成功后，可以看到 Project 和 Group 等信息，这时先配置一下GitLab账号信息。
+
+点击右上角小头像，选择Setting，左侧选则SSH Keys。
+
+可以看到右侧出现一个文本框，这个文本框用于输入本地的SSH秘钥，下面我们来获取一下本地的SSH秘钥。
+
+***
+
+**下载Git_windows**
+
+因为默认Windows不下载Git，要下载一个[GitWindows](https://gitforwindows.org/)的客户端。
+
+https://gitforwindows.org/
+
+一路默认安装.......
+
+成功之后，建立一个测试文件夹，右键点击文件夹内空白处，可以看到出现了"Git GUI Here"与"Git Bash Here"
+
+![右键](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816173758.png)
+
+选择`Git Bash Here`会打开一个命令终端
+
+在终端内配置SSH，其中双引号内替换为在GitLab中注册的用户名和邮箱
+
+`git config --global user.name "Your Name"`
+
+`git config --global user.email "example@email.com"`
+
+生成密钥，双引号内邮箱替换
+
+`ssh-keygen -t rsa -C "example@email.com"`
+
+连续三个回车（第一个回车是将密钥生成至默认的文件夹内，第二个和第三个回车是不创建密码）成功可以看到
+
+![生成密钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816174416.png)
+
+红圈内即是默认生成的路径，可从该路径内看到生成的密钥。
+
+打开后缀为`.pub`的文件，复制所有添加至刚刚的SSH key处添加即可，（title为自动生成）。
+
+![添加秘钥](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_008.png)
+
+***
+
+**Git测试**
+
+在测试文件夹内点击右键，选择`Git GUI Here`
+
+选择`Clone Existing Repository`
+
+![clone](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180259.png)
+
+在第一行输入 `git@219.223.251.59:public_group/test.git`，第二行输入当前的文件夹再+上`/test`作为新建测试工程的文件夹。
+
+![](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180331.png)
+
