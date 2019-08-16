@@ -4,6 +4,8 @@ Welcome to the git_configure wiki!
 
 [Windows版本的Git配置点这里](https://github.com/leledeyuan00/git_configure/wiki/Windows)
 
+Ubuntu看下面 👇
+
 ***
 
 安装小兔子，小兔子是一个Linux的可视化Git应用程序，可以比较直观的使用Git
