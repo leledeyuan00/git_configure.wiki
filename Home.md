@@ -2,7 +2,7 @@ Welcome to the git_configure wiki!
 
 ***
 
-[这是Windows版本的Git配置](https://github.com/leledeyuan00/git_configure/wiki/Windows)
+[Windows版本的Git配置点这里](https://github.com/leledeyuan00/git_configure/wiki/Windows)
 
 ***
 
