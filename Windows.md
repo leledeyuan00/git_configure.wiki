@@ -81,8 +81,51 @@ Are you sure you want to continue connecting (yes/no)?
 
 **安装小乌龟**
 
+[下载小乌龟](https://tortoisegit.org/download/)按照系统位数来，语言包看心情~
+
+https://tortoisegit.org/download/
+
+下载之后安装，一路默认即可....
+
+安装成功之后会自动弹出一个配置界面，注意用户名邮箱等信息是否一致，Git的路径是否正确。
+
+最后要配置小乌龟使用的密钥，这一步比较麻烦
+
+选择`Generate PuTTY key pair`
+
+![Generate](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180626.png)
+
+选择上方的`Conversions`导入密钥`Import Key`
+
+找到刚刚生成的密钥路径，选择没有后缀`id_rsa`私钥
+
+然后保存小乌龟的公钥也至.ssh文件夹，命名为`id_rsa_tor`
+
+![保存公钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180831.png)
+
+再保存私钥，命名为`id_rsa_tor.ppk`
+
+![保存私钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180902.png)
 
 
+![私钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180930.png)
+
+
+即可关闭完成设置~~
+
+***
+
+**初次使用**
+
+在测试文件夹内，把刚刚clone下来的删掉，重新右键可以看到多了几个小乌龟，选择clone
+
+![小乌龟](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816181019.png)
+
+在`Load Putty Key`中选择刚刚保存的小乌龟的公钥`id_rsa_tor.ppk`
+
+![公钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816181105.png)
+
+上面的URL和Directory与Git Gui相同~ clone一下
 
 
 
