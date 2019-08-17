@@ -147,3 +147,4 @@ clone一下
 
 Pull 和 Push 的方式和Ubuntu中的小兔子是相同的，可以参考Ubuntu的Tutorial，在主页面的最下方~
 
+[Ubuntu 小兔子配置](https://github.com/leledeyuan00/git_configure/wiki)
