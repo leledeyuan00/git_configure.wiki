@@ -147,6 +147,12 @@ clone一下
 
 ***
 
-Pull 和 Push 的方式和Ubuntu中的小兔子是相同的，可以参考Ubuntu的Tutorial，在主页面的最下方~
+Pull 和 Push 的方式和Ubuntu中的小兔子大致是相同的。
+
+小乌龟的Push是和Commit在一起一键完成的，右键空白处选择`commit&push`
+
+在填写完Commit信息后，在下面的commit按钮右边的小箭头拉开，选择`commit&push`就可以同时评论和递交代码了。
+
+其他可以参考Ubuntu的Tutorial，在主页面的最下方~
 
 [Ubuntu 小兔子配置](https://github.com/leledeyuan00/git_configure/wiki)
