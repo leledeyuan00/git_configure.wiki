@@ -52,7 +52,7 @@ https://gitforwindows.org/
 
 红圈内即是默认生成的路径，可从该路径内看到生成的密钥。(路径中的Users即是Windows的当前用户名)
 
-找到保存秘钥的文件夹，打开后缀为`.pub`的文件，复制所有添加至刚刚的SSH key处添加即可，（title为自动生成）。
+找到保存秘钥的文件夹，打开后缀为`.pub`的文件（可以通过txt文本文档打开），复制所有添加至刚刚的SSH key处添加即可，（title为自动生成）。
 
 ![添加秘钥](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_008.png)
 
