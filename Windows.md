@@ -48,9 +48,9 @@ https://gitforwindows.org/
 
 ![生成密钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816174416.png)
 
-红圈内即是默认生成的路径，可从该路径内看到生成的密钥。
+红圈内即是默认生成的路径，可从该路径内看到生成的密钥。(路径中的Users即是Windows的当前用户名)
 
-打开后缀为`.pub`的文件，复制所有添加至刚刚的SSH key处添加即可，（title为自动生成）。
+找到保存秘钥的文件夹，打开后缀为`.pub`的文件，复制所有添加至刚刚的SSH key处添加即可，（title为自动生成）。
 
 ![添加秘钥](https://raw.githubusercontent.com/leledeyuan00/git_configure/master/Selection_008.png)
 
@@ -64,7 +64,13 @@ https://gitforwindows.org/
 
 ![clone](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180259.png)
 
-在第一行输入 `git@219.223.251.59:public_group/test.git`，第二行输入当前的文件夹再+上`/test`作为新建测试工程的文件夹。
+在第一行输入
+
+ `git@219.223.251.59:public_group/test.git`
+
+第二行选择当前的新建的文件夹路径，这里的Git_GUI还需要手动在尾部加一个文件夹作为工程文件夹。
+
+例如：`(Your Directory Path)D:/test`+`/test`
 
 ![](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180331.png)
 
@@ -97,7 +103,7 @@ https://tortoisegit.org/download/
 
 ![Generate](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180626.png)
 
-选择**上方标签栏**的`Conversions`导入密钥`Import Key`
+在新弹出的窗口**上方标签栏**选择`Conversions`导入密钥`Import Key`
 
 找到刚刚生成的密钥路径，选择没有后缀`id_rsa`私钥
 
