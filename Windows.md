@@ -87,7 +87,9 @@ https://tortoisegit.org/download/
 
 下载之后安装，一路默认即可....
 
-安装成功之后会自动弹出一个配置界面，注意用户名邮箱等信息是否一致，Git的路径是否正确。
+安装成功之后会自动弹出一个配置界面
+
+前面几步只要注意**Git的路径**是否正确，**用户名邮箱**等信息是否一致即可。
 
 最后要配置小乌龟使用的密钥，这一步比较麻烦
 
@@ -95,11 +97,13 @@ https://tortoisegit.org/download/
 
 ![Generate](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180626.png)
 
-选择上方的`Conversions`导入密钥`Import Key`
+选择**上方标签栏**的`Conversions`导入密钥`Import Key`
 
 找到刚刚生成的密钥路径，选择没有后缀`id_rsa`私钥
 
-然后保存小乌龟的公钥也至.ssh文件夹，命名为`id_rsa_tor`
+然后点击`save public key`
+
+保存小乌龟的公钥也至.ssh文件夹，命名为`id_rsa_tor`
 
 ![保存公钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180831.png)
 
@@ -111,13 +115,13 @@ https://tortoisegit.org/download/
 ![私钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816180930.png)
 
 
-即可关闭完成设置~~
+保存完就可以关闭完成设置了~~
 
 ***
 
 **初次使用**
 
-在测试文件夹内，把刚刚clone下来的删掉，重新右键可以看到多了几个小乌龟，选择clone
+在测试文件夹内，把刚刚clone下来的删掉，重新右键电机空白处就可以看到多了几个小乌龟，选择clone
 
 ![小乌龟](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816181019.png)
 
@@ -125,7 +129,15 @@ https://tortoisegit.org/download/
 
 ![公钥](https://github.com/leledeyuan00/git_configure/blob/master/windows/微信截图_20190816181105.png)
 
-上面的URL和Directory与Git Gui相同~ clone一下
+上面的URL与Git Gui相同，Directory这里会自动生成~ 
 
+clone一下
 
+第一次会弹出个**Warning**出来，询问是否信任这个主机，选是就可以啦。
+
+然后就可以成功clone啦。
+
+***
+
+Pull 和 Push 的方式和Ubuntu中的小兔子是相同的，可以参考Ubuntu的Tutorial，在主页面的最下方~
 
