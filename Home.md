@@ -45,7 +45,7 @@ username和邮箱可用作登录账号，建议填写可使用的邮箱，以后
 
 生成秘钥，引号内替换为注册邮箱。
 
-`ssh-keygen -trsa -C "youremail@example.com"`
+`ssh-keygen -t rsa -C "youremail@example.com"`
 
 连续按三个回车。（第一个回车是将秘钥生成在默认目录下，第二个回车和第三个回车是生成空密码）
 
